@@ -1,0 +1,132 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(
+        135deg,
+        #f8f0ff,
+        #eadcf8,
+        #f3e8ff
+    );
+    font-family: 'Poppins', sans-serif;
+}
+
+calculator {
+    width: 340px;
+    padding: 25px;
+    border-radius: 25px;
+    background: rgba(255, 255, 255, 0.75);
+    box-shadow: 0 15px 40px rgba(125, 85, 160, 0.2);
+    border: 1px solid #ffffff;
+    backdrop-filter: blur(10px);
+}
+
+.calculator h1 {
+    text-align: center;
+    color: #8e6bb5;
+    font-size: 27px;
+    margin-bottom: 22px;
+    font-weight: 600;
+}
+
+#display {
+    width: 100%;
+    height: 75px;
+    margin-bottom: 22px;
+    padding: 15px;
+    border: none;
+    outline: none;
+    border-radius: 15px;
+    background: #f4ecfb;
+    color: #72518f;
+    font-size: 30px;
+    text-align: right;
+    box-shadow: inset 0 3px 8px rgba(130, 90, 160, 0.1);
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+.buttons button {
+    height: 60px;
+    border: none;
+    border-radius: 15px;
+    background: #f0e5fa;
+    color: #795b98;
+    font-size: 20px;
+    font-weight: 500;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(130, 90, 160, 0.12);
+    transition: 0.2s ease;
+}
+
+.buttons button:hover {
+    background: #e4d2f4;
+    transform: translateY(-3px);
+}
+
+.buttons button.operator {
+    background: #cdb4e8;
+    color: #ffffff;
+    font-size: 22px;
+}
+
+.buttons button.operator:hover {
+    background: #b995d9;
+}
+
+.buttons button.clear {
+    background: #e8cde8;
+    color: #865d91;
+}
+
+.buttons button.delete {
+    background: #dfc9ed;
+    color: #795b98;
+}
+
+.buttons button.equal {
+    background: #a987ca;
+    color: #ffffff;
+    font-size: 24px;
+}
+
+.buttons button.equal:hover {
+    background: #9670bb;
+}
+
+.calculator {
+    animation: appear 0.8s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 400px) {
+    .calculator {
+        width: 90%;
+        padding: 20px;
+    }
+
+    .buttons button {
+        height: 55px;
+    }
+}
